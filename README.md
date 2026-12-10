@@ -1,5 +1,7 @@
 # Basic Portfolio Template for Students
 
+**Live:** [basic-portfolio-for-my-students.vercel.app](https://basic-portfolio-for-my-students.vercel.app)
+
 **A responsive personal portfolio built with plain HTML, CSS and JavaScript, created as a teaching example for students in my Front-End Development course.**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
